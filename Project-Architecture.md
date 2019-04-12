@@ -1,23 +1,24 @@
-Design:
-Re-create basic UI for all pages, which includes: logo, navigation, title, bg image
+**Design:**
 
-Pages:
+- Re-create basic UI for all pages, which includes: logo, navigation, title, bg image
 
-- Sign in/Sign Up:
-make this as a landing page
-UI design
+**Pages:**
 
-- Events
-create a event page
-connect to firebase DB
-invitations and upcoming events
+Sign in/Sign Up:
+- make this as a landing page
+- UI design
 
-- Account
-account options (set up, edit info, change pw, reset pw)
-information about the person in 3 steps: Name, Last Name, Password; day; place, time, cake
+Events
+- create a event page
+- connect to firebase DB
+- invitations and upcoming events
 
-- Contact
-contact devs info, office address
+Account
+- account options (set up, edit info, change pw, reset pw)
+- information about the person in 3 steps: Name, Last Name, Password; day; place, time, cake
 
-- Home Page
-app description
+Contact
+- contact devs info, office address
+
+Home Page
+- app description
