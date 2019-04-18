@@ -12,8 +12,10 @@ Events
 - create a event page
 - connect to firebase DB
 - invitations and upcoming events
-- add new event button and functionality
 - search bar
+
+Add Event
+- add new event button and functionality
 
 Account
 - account options (set up, edit info, change pw, reset pw)
