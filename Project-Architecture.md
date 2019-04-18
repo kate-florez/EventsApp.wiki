@@ -13,6 +13,7 @@ Events
 - connect to firebase DB
 - invitations and upcoming events
 - add new event button and functionality
+- search bar
 
 Account
 - account options (set up, edit info, change pw, reset pw)
