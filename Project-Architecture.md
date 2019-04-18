@@ -12,6 +12,7 @@ Events
 - create a event page
 - connect to firebase DB
 - invitations and upcoming events
+- add new event button and functionality
 
 Account
 - account options (set up, edit info, change pw, reset pw)
@@ -20,5 +21,5 @@ Account
 Contact
 - contact devs info, office address
 
-Home Page
-- app description
+About Page
+- app description, how it works info
