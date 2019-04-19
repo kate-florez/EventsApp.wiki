@@ -1,1 +1,1 @@
-[[src/images/signin-bkg.jpg]]
+![](src/images/hero-bkg.jpg)
