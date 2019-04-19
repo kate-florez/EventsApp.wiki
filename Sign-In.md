@@ -1,1 +1,0 @@
-![](src/images/hero-bkg.jpg)
