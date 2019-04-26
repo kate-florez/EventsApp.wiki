@@ -1,0 +1,7 @@
+- Sign In / Sign Up / Forgot Pw, cannot go back, create login page, have these 3 components inside
+- sign in with logged in user looks off
+- Build: remove extra files
+- logo: move to the left
+- style 'sign out' button
+- fix titles for pages
+- sign up - fix permission denied error
